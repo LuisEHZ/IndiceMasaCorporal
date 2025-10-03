@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\bin\Debug\IndiceDeMasaCorporal.Console.exe.config
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\bin\Debug\IndiceDeMasaCorporal.Console.exe
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\bin\Debug\IndiceDeMasaCorporal.Console.pdb
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\obj\Debug\IndiceDeMasaCorporal.Console.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\obj\Debug\IndiceDeMasaCorporal.Console.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\obj\Debug\IndiceDeMasaCorporal.Console.exe
+C:\Users\USUARIO\OneDrive\Documentos\Codigos de programacion\IndiceDeMasaCorporal\IndiceDeMasaCorporal.Console\obj\Debug\IndiceDeMasaCorporal.Console.pdb
